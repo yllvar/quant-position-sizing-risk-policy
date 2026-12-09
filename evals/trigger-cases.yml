@@ -1,0 +1,7 @@
+should:
+  - "Account $20k, risk 1% per trade, entry 50 stop 46 — how many shares?"
+  - "Half-Kelly fraction for p=0.55, b=1?"
+  - "Write my risk policy with a kill switch"
+should_not:
+  - "Which signal should I trade today?"
+  - "Explain the Kelly criterion derivation"
